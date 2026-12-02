@@ -19,7 +19,7 @@ export const darajaAuth = async (req, res) => {
     console.error("Daraja authentication failed:", error.message);
 
     return res.status(502).json({
-      success: false,
+      success: false, 
       message: "Could not authenticate with Daraja"
     });
   }

@@ -43,6 +43,8 @@ export async function getAccessToken() {
       }
     );
 
+    //console.log(response);
+
     const data = response.data;
 
     if (!data.access_token) {
@@ -151,7 +153,7 @@ export async function initiateStkPush({ phoneNumber, jobId }) {
     PartyB: shortcode, // The business shortcode receiving the payment.
     PhoneNumber: phone, // The phone number that will receive the STK Push prompt.
     CallBackURL: callbackUrl, // The URL Daraja will send the transaction result to.
-    AccountReference: `JOB${String(jobId).slice(-8)}`, // Unique payment reference used to identify the job being paid for.
+    AccountReference: `JOB${String(jobId).slice(-8)}`, //JOBdy67 // Unique payment reference used to identify the job being paid for.
     TransactionDesc: "SkillBridge job posting" // Short description explaining the purpose of the payment.
   };
 

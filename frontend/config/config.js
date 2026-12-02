@@ -3,8 +3,8 @@ const config = {
         apiUrl: "http://localhost:4002"
     },
     production: {
-        apiUrl: "" //render api
-    }
+        apiUrl: "https://skill-bridge-z0vh.onrender.com" //render api
+    } 
 };
 
 export default config;
